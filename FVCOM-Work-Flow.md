@@ -2,7 +2,7 @@ Welcome to the FVCOM wiki!
 
 ## **LIS Coastal LIDAR**
 
-### Data:
+### LIDAR Data:
 
 Here are NOAA links to recent Connecticut LIDAR data and what I've sorted out so far:
 
@@ -34,7 +34,7 @@ There is a gap between the 2012 and 2014 studies, but there are these additional
 2011 FEMA Lidar: Quinnipiac River Watershed (CT)
 2011 USGS Lidar: Northeast (NY to ME)
 
-### Parsing Data:
+### Parsing LIDAR Data:
 LAS files are distributed in a compressed format with extension *.LAZ.  These can be uncomressed to *.LAS files using LASzip which is available at http://www.laszip.org/ .  Both UNIX source and Windows binaries are available and it is quite straightforward
 
 ArcGIS has built in support for reading LAS .  Todd found the following video which describes how to convert these to grids using ArcGIS: 
